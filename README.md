@@ -101,10 +101,11 @@ npm run dev
 
 | Variable | Description | Example |
 | --- | --- | --- |
-| `DATABASE_URL` | PostgreSQL connection string | `postgresql://postgres:postgres@localhost:5432/authdb?schema=public` |
-| `JWT_ACCESS_SECRET` | Secret used to sign/verify 15m access tokens | `replace-with-strong-access-secret` |
-| `JWT_REFRESH_SECRET` | Secret used to sign/verify 7d refresh tokens | `replace-with-strong-refresh-secret` |
+| `NODE_ENV` | Runtime environment (`development` or `production`) | `development` |
 | `PORT` | Backend HTTP port | `4000` |
+| `DATABASE_URL` | PostgreSQL connection string | `postgresql://postgres:postgres@localhost:5432/authdb?schema=public` |
+| `JWT_ACCESS_SECRET` | Secret used to sign/verify 15m access tokens | `replace-with-random-access-secret` |
+| `JWT_REFRESH_SECRET` | Secret used to sign/verify 7d refresh tokens | `replace-with-random-refresh-secret` |
 | `FRONTEND_URL` | Allowed CORS origin for cookie requests | `http://localhost:3000` |
 
 ### Frontend (`frontend/.env.local`)
